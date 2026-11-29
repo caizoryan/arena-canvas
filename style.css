@@ -44,7 +44,7 @@
 }
 
 * {
-  font-family: "ABC ROM Unlicensed Trial", Areal;
+  font-family: "ABC ROM Widths Variable Trial", Areal;
 	font-variation-settings: "MONO" var(--monospaceness);
 	box-sizing: border-box;
 	tab-size: 2em;
@@ -123,6 +123,7 @@ h6 {
 
 strong {
 	background: #ff04;
+	font-weight: 600;
 }
 
 .popup {

@@ -14,7 +14,7 @@ import { startPresence } from "./presence-ui.js";
 
 // The deployed dev Room server until production is deployed. Set
 // localStorage "room-server" to use another one.
-const DEFAULT_SERVER = "wss://arena-canvas-rooms-dev.pashineaaryan.workers.dev";
+const DEFAULT_SERVER = "wss://arena-canvas-rooms-dev.caizo.workers.dev";
 
 const readStorage = (key) => {
 	try {
